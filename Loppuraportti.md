@@ -13,4 +13,4 @@ Tällä sivulla näkyy reseptin lisäksi MUOKKAA ja POISTA napit, joiden avulla 
 ![lisaa](http://student.labranet.jamk.fi/~H8404/images/lisaaikkuna.png)
 ![lisaa2](http://student.labranet.jamk.fi/~H8404/images/lisaaikkuna2.png)
 
-Reseptin lisääminen puolestaan näyttää tältä.
+Reseptin lisääminen puolestaan näyttää tältä. Ainesosien ja reseptin vaiheiden lisääminen tapahtuu LISÄÄ painikeen avulla, joka lisää aineen/vaiheen listaan, mikä näkyy alapuolella. Koko resepti tallentuu vasta TALLENNA RESEPTI napin painalluksen jälkeen. Tällä samallasivulla tapahtuu myös reseptin muokkaaminen, jos painat MUOKKAA RESEPTIÄ nappia. 
