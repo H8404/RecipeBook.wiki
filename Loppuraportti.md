@@ -8,4 +8,9 @@ Reseptikirjan pääsivu näyttää tältä. Tällä sivulla näkyy kaikki tallen
 
 ![naytaikkuna](http://student.labranet.jamk.fi/~H8404/images/naytaikkuna.png)
 
-Tällä sivulla 
+Tällä sivulla näkyy reseptin lisäksi MUOKKAA ja POISTA napit, joiden avulla reseptiä voi muokata tai sen voi poistaa.
+
+![lisaa](http://student.labranet.jamk.fi/~H8404/images/lisaaikkuna.png)
+![lisaa2](http://student.labranet.jamk.fi/~H8404/images/lisaaikkuna2.png)
+
+Reseptin lisääminen puolestaan näyttää tältä.
