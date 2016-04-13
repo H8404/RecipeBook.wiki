@@ -14,3 +14,7 @@ Tällä sivulla näkyy reseptin lisäksi MUOKKAA ja POISTA napit, joiden avulla 
 ![lisaa2](http://student.labranet.jamk.fi/~H8404/images/lisaaikkuna2.png)
 
 Reseptin lisääminen puolestaan näyttää tältä. Ainesosien ja reseptin vaiheiden lisääminen tapahtuu LISÄÄ painikeen avulla, joka lisää aineen/vaiheen listaan, mikä näkyy alapuolella. Koko resepti tallentuu vasta TALLENNA RESEPTI napin painalluksen jälkeen. Tällä samallasivulla tapahtuu myös reseptin muokkaaminen, jos painat MUOKKAA RESEPTIÄ nappia. 
+
+##Jatkokehitys
+
+Tulen lisämään ohjelmaan tulevaisuudessa valokuvaominaisuuden eli käyttäjä voi ladata omalta tietokoneelta kuvan, joka tallennetaan reseptin yhteyteen. Reseptikirjan lisää/muokkaa resepti ominaisuutta voisi myös vielä jatkokehittää paremmaksi.
