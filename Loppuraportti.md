@@ -1,8 +1,8 @@
 #Loppuraportti
 
-##Tuotos ja asentaminen
+##Lopputulos ja asentaminen
 
-Tein Windows-ohjelmoinnin harjoitustyöksi leivontareseptikirja oman harrastukseni tueksi. Reseptikirjan pääominaisuuksia on reseptien selaaminen, lisääminen ja muokkaaminen ja poistaminen.
+Tein Windows-ohjelmoinnin harjoitustyöksi leivontareseptikirja oman harrastukseni tueksi. Reseptikirjan pääominaisuuksia on reseptien selaaminen, lisääminen, muokkaaminen ja poistaminen. Ohjelman asentaminen tapahtuu ClickOnce asennuspaketilla, joka löytyy täältä \\ghost.labranet.jamk.fi\temp\Install\H8404\Reseptikirja2. Asennuksessa ei tarvitse huomioida mitään ihmeellistä, kunhan vain painelaa OK ja antaa luvan aennukselle. Asennuspaketti kansiosta löytyy myös recipeXML.xml teidosto, jos haluaa ohjelmalle testidataa. Tämän tiedoston voi kopioida ja laittaa kansioon, johon reseptikirja-ohjelma on asennettu.
 
 ##Käyttöohjeet
 
