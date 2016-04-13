@@ -4,6 +4,23 @@
 
 Tein Windows-ohjelmoinnin harjoitustyöksi leivontareseptikirja oman harrastukseni tueksi. Reseptikirjan pääominaisuuksia on reseptien selaaminen, lisääminen, muokkaaminen ja poistaminen. Ohjelman asentaminen tapahtuu ClickOnce asennuspaketilla, joka löytyy täältä \\ghost.labranet.jamk.fi\temp\Install\H8404\Reseptikirja2. Asennuksessa ei tarvitse huomioida mitään ihmeellistä, kunhan vain painaa OK ja antaa luvan alennukselle. Asennuspaketti kansiosta löytyy myös recipeXML.xml tiedosto, jos haluaa ohjelmalle testidataa. Tämän tiedoston voi kopioida ja laittaa kansioon, johon reseptikirja-ohjelma on asennettu.
 
+##Toteutetut ja toteuttamatta jääneet ominaisuudet
+
+###Toteutetut ominaisuudet
+* Reseptien selailu
+* Reseptin katselu
+* Reseptin lisääminen
+* Reseptin muokkaaminen
+* Reseptin poistaminen
+* Reseptien hakeminen
+
+###Toteuttamatta jääneet ominaisuudet
+* Kuvien tallentaminen
+* Kirjautuminen reseptejä lisättäeksi
+
+###Alkuperäsestä suunnitelmasta poikkeavat ominaisuudet
+* Kategoria haku
+
 ##Käyttöohjeet
 
 ![Paaikkuna](http://student.labranet.jamk.fi/~H8404/images/paaikkuna.png)
