@@ -18,3 +18,7 @@ Reseptin lisääminen puolestaan näyttää tältä. Ainesosien ja reseptin vaih
 ##Jatkokehitys
 
 Tulen lisämään ohjelmaan tulevaisuudessa valokuvaominaisuuden eli käyttäjä voi ladata omalta tietokoneelta kuvan, joka tallennetaan reseptin yhteyteen. Reseptikirjan lisää/muokkaa resepti ominaisuutta voisi myös vielä jatkokehittää paremmaksi.
+
+##Toteutus
+
+Ohjelman toteuttaminen sujui varsin vaivattomasti, lukuun ottamatta muutamia ongelma kohtia. Työn toteutukseen kului aikaa yhteensä noin 30h. Tästä luvusta en kuitenkaan ole varma, sillä unohdin ottaa tunnit ylös.
