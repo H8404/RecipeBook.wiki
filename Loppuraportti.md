@@ -19,6 +19,7 @@ Reseptin lisääminen puolestaan näyttää tältä. Ainesosien ja reseptin vaih
 
 Tulen lisämään ohjelmaan tulevaisuudessa valokuvaominaisuuden eli käyttäjä voi ladata omalta tietokoneelta kuvan, joka tallennetaan reseptin yhteyteen. Reseptikirjan lisää/muokkaa resepti ominaisuutta voisi myös vielä jatkokehittää paremmaksi.
 
-##Toteutus
+##Toteutus ja oppiminen
 
-Ohjelman toteuttaminen sujui varsin vaivattomasti, lukuun ottamatta muutamia ongelma kohtia. Työn toteutukseen kului aikaa yhteensä noin 30h. Tästä luvusta en kuitenkaan ole varma, sillä unohdin ottaa tunnit ylös.
+Ohjelman toteuttaminen sujui varsin vaivattomasti, lukuun ottamatta muutamia ongelma kohtia. Ongelmia oli esimerkiksi reseptin ainesosien tallentamisessa, sekä tietyn reseptin etsimisessä. Työn toteutukseen kului aikaa yhteensä noin 30h. Tästä luvusta en kuitenkaan ole varma, sillä unohdin ottaa tunnit ylös.
+Ohjelmaa tehdessä oppi hyvin XML-tiedoston kädittelyä C#:lla. Kokeilin ohjelmaa tehdessä muutamia erilaisia tapoja käsitellä XML-tiedostoa, kuten XmlDataProvider:ia, LINQ:ta ja XmlDocument luokkaan käyttöä. Ohjelma käyttääkin tällä hetkellä, sekä XmlDocument luokkaa kuin XDocument luokkaakin. Ohjelmassa olisi voinut harjoitella BL-luokan käyttöä, sillä tällä hetkellä toteutus on täysin code behindissa. XML-tiedostosta olisi voinut tehdä myös resepti luokan, jonka avulla xml tiedoston käsittely olisi hoidettu. Kaikenkaikkiaan olen ihan tyytyväinen työhön. Työ olisi voinnut kuitenkin sisältää enemmän toiminnallisuutta. Antaisin itselleni pisteitä 15/30.
