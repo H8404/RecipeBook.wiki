@@ -16,7 +16,7 @@ Tein Windows-ohjelmoinnin harjoitustyöksi leivontareseptikirjan harrastukseni t
 
 ###Toteuttamatta jääneet ominaisuudet
 * Kuvien tallentaminen
-* Kirjautuminen reseptejä lisättäeksi
+* Kirjautuminen reseptin lisäämiseksi
 
 ###Alkuperäsestä suunnitelmasta poikkeavat ominaisuudet
 * Kategoria haku
