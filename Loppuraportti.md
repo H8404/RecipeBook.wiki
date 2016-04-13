@@ -1,5 +1,9 @@
 #Loppuraportti
 
+##Tuotos ja asentaminen
+
+Tein Windows-ohjelmoinnin harjoitustyöksi leivontareseptikirja oman harrastukseni tueksi. Reseptikirjan pääominaisuuksia on reseptien selaaminen, lisääminen ja muokkaaminen ja poistaminen.
+
 ##Käyttöohjeet
 
 ![Paaikkuna](http://student.labranet.jamk.fi/~H8404/images/paaikkuna.png)
